@@ -6,7 +6,7 @@ Play **Cue Club 2: Pool & Snooker** on Apple silicon with a native macOS launche
 
 ## Features
 
-- Offline pool and snooker, including Quick Match, practice, tournaments and local multiplayer.
+- Online/Offline pool and snooker, including Quick Match, practice, tournaments and local multiplayer.
 - Native graphics through Metal, with an optional Metal performance HUD.
 - A launcher that follows your macOS language. Choose the game language independently from twelve regional variants.
 - One-time import and a Finder shortcut to the imported game files.
