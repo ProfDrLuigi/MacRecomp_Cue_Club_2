@@ -23,7 +23,7 @@ You need an Apple silicon Mac with macOS 26.6 or later, a Metal 4 capable GPU an
 2. Select **Import game…** and choose the installed Windows Steam game folder containing `cueclub2.exe`, `audio`, `gfx` and `txt`. 
 3. Choose the game language and press **Play**.
 
-The wrapper checks the game build and copies the required files to `~/Library/Application Support/PCNative/Cue Club 2/Imported/Contents/Resources/GameData`. The original installation stays intact. The game stores profiles, saves and logs in the parent `PCNative/Cue Club 2` support folder.
+The wrapper checks the game build and copies the required files to `~/Library/Application Support/PCNative/Cue Club 2/Imported/Contents/Resources/GameData`. The original installation stays intact. The game stores profiles, saves and logs.
 
 The release includes the native runtime and its dependencies. The player supplies the game files. No compiler is required. The app is ad-hoc signed.
 
