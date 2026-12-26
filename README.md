@@ -20,7 +20,7 @@ Steam is unnecessary during play. Steam achievements and online multiplayer are 
 You need an Apple silicon Mac with macOS 26.6 or later, a Metal 4 capable GPU and your own installed copy of Cue Club 2 from **23 January 2026**. Allow about 200 MB for the local import and runtime, plus space for saves and caches.
 
 1. Extract the ZIP and open **Cue Club 2.app**.
-2. Select **Import game…** and choose the installed Windows game folder containing `cueclub2.exe`, `audio`, `gfx` and `txt`. 
+2. Select **Import game…** and choose the installed Windows Steam game folder containing `cueclub2.exe`, `audio`, `gfx` and `txt`. 
 3. Choose the game language and press **Play**.
 
 The wrapper checks the game build and copies the required files to `~/Library/Application Support/PCNative/Cue Club 2/Imported/Contents/Resources/GameData`. The original installation stays intact. The game stores profiles, saves and logs in the parent `PCNative/Cue Club 2` support folder.
