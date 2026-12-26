@@ -1,0 +1,172 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Cue Club 2 (macOS)",
+  "repo": "ProfDrLuigi/MacRecomp_Cue_Club_2",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game",
+      "label": "Installed Cue Club 2 folder",
+      "help": "Choose your installed Windows copy of Cue Club 2, build 2026-01-23. The folder must contain cueclub2.exe, audio, gfx and txt. The importer keeps a private copy.",
+      "formats": [
+        {
+          "type": "folder"
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "Cue Club 2.app"
+    ],
+    "args": [
+      "--play",
+      "--home={data}"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "Cue Club 2.app"
+    ],
+    "args": [
+      "--prepare",
+      "--home={data}",
+      "--game={input:game}"
+    ],
+    "done": [
+      "{data}/Imported/Contents/Resources/GameData/.pcnative-cue-assets",
+      "{data}/Imported/Contents/Resources/GameData/cueclub2.exe",
+      "{data}/Imported/Contents/Resources/GameData/txt/English-GB/menu.dat"
+    ],
+    "keeps_copy": true
+  },
+  "system": {
+    "macos": {
+      "version": "26.6",
+      "graphics": {
+        "metal": "4"
+      }
+    }
+  },
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/Imported/Contents/Resources/GameData"
+      }
+    ]
+  },
+  "exit_codes": {
+    "20": "Check the game build, installation folder, permissions and available storage. Close any running Cue Club 2 session before importing again."
+  },
+  "settings": [
+    {
+      "id": "language",
+      "label": "Game language",
+      "group": "Game",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Launcher preference",
+          "args": []
+        },
+        {
+          "label": "English (Global)",
+          "args": [
+            "--language=English-GB"
+          ]
+        },
+        {
+          "label": "English (US)",
+          "args": [
+            "--language=English-US"
+          ]
+        },
+        {
+          "label": "Deutsch",
+          "args": [
+            "--language=German"
+          ]
+        },
+        {
+          "label": "Français",
+          "args": [
+            "--language=French"
+          ]
+        },
+        {
+          "label": "Español",
+          "args": [
+            "--language=Spanish"
+          ]
+        },
+        {
+          "label": "Italiano",
+          "args": [
+            "--language=Italian"
+          ]
+        },
+        {
+          "label": "Nederlands",
+          "args": [
+            "--language=Dutch"
+          ]
+        },
+        {
+          "label": "Polski",
+          "args": [
+            "--language=Polish"
+          ]
+        },
+        {
+          "label": "Português (Portugal)",
+          "args": [
+            "--language=Portuguese-PT"
+          ]
+        },
+        {
+          "label": "Português (Brasil)",
+          "args": [
+            "--language=Portuguese-BR"
+          ]
+        },
+        {
+          "label": "Русский",
+          "args": [
+            "--language=Russian"
+          ]
+        },
+        {
+          "label": "Türkçe",
+          "args": [
+            "--language=Turkish"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metal_hud",
+      "label": "Metal HUD",
+      "group": "Graphics",
+      "in": "args",
+      "choices": [
+        {
+          "label": "Launcher preference",
+          "args": []
+        },
+        {
+          "label": "Off",
+          "args": [
+            "--hud=0"
+          ]
+        },
+        {
+          "label": "On",
+          "args": [
+            "--hud=1"
+          ]
+        }
+      ]
+    }
+  ]
+}
